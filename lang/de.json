@@ -976,14 +976,14 @@
     "sso_no_account": "Ihr SSO-Konto passt zu keinem Benutzer hier. Bitten Sie einen Administrator, einen Benutzer mit Ihrer E-Mail-Adresse anzulegen.",
     "sso_cancelled": "Die Anmeldung mit SSO wurde abgebrochen.",
     "sso_email_unverified": "Ihr Identitätsanbieter hat Ihre E-Mail-Adresse nicht bestätigt, darum kann sie keinem Benutzer hier zugeordnet werden. Bitten Sie Ihren Administrator, sie dort zu bestätigen, und versuchen Sie es dann erneut.",
-    "sso_app_title": "Bei der InvoiceShelf-App auf {device} anmelden?",
-    "sso_app_notice": "Fahren Sie nur fort, wenn Sie diese Anmeldung gerade selbst in der InvoiceShelf-App gestartet haben. Hat Ihnen jemand diesen Link geschickt, brechen Sie ab: Sonst würde sein Gerät bei Ihrem Konto angemeldet.",
+    "sso_app_title": "Bei der HF Finance-App auf {device} anmelden?",
+    "sso_app_notice": "Fahren Sie nur fort, wenn Sie diese Anmeldung gerade selbst in der HF Finance-App gestartet haben. Hat Ihnen jemand diesen Link geschickt, brechen Sie ab: Sonst würde sein Gerät bei Ihrem Konto angemeldet.",
     "sso_app_continue": "Fortfahren",
     "sso_app_cancel": "Abbrechen"
   },
   "client": {
     "connect_heading": "Stellen Sie eine Verbindung zu Ihrem Server her",
-    "connect_description": "Geben Sie die Adresse des InvoiceShelf Servers ein, den Sie verwenden möchten.",
+    "connect_description": "Geben Sie die Adresse des HF Finance Servers ein, den Sie verwenden möchten.",
     "server_address": "Serveradresse",
     "connect": "Verbinden",
     "connect_anyway": "Trotzdem verbinden",
@@ -1006,8 +1006,8 @@
     "app_lock_toggle": "Face ID oder Fingerabdruck zum Öffnen der App erforderlich",
     "app_lock_toggle_description": "Die App sperrt sich beim Öffnen und wenn Sie nach einer Weile zu ihr zurückkehren.",
     "app_lock_enable_failed": "Die App-Sperre wurde nicht eingeschaltet: Dieses Gerät hat nicht bestätigt, dass Sie es sind.",
-    "app_lock_reason": "InvoiceShelf entsperren",
-    "app_lock_locked_heading": "InvoiceShelf ist gesperrt",
+    "app_lock_reason": "HF Finance entsperren",
+    "app_lock_locked_heading": "HF Finance ist gesperrt",
     "app_lock_locked_description": "Bestätigen Sie, dass Sie es sind, um zu Ihrem Konto zurückzukehren.",
     "app_lock_unlock": "Entsperren",
     "app_lock_sign_out": "Stattdessen abmelden"
@@ -1060,7 +1060,7 @@
     "module_not_purchased": "Modul noch nicht erworben",
     "module_not_found": "Modul nicht gefunden",
     "runtime_missing": "Die Moduldateien fehlen. Installieren Sie das Modul erneut, bevor Sie es aktivieren.",
-    "version_not_supported": "Die erforderliche Mindestversion für dieses Modul passt nicht. Bitte aktualisieren Sie InvoiceShelf auf Version {version}, um fortzufahren.",
+    "version_not_supported": "Die erforderliche Mindestversion für dieses Modul passt nicht. Bitte aktualisieren Sie HF Finance auf Version {version}, um fortzufahren.",
     "last_updated": "Zuletzt aktualisiert am",
     "connect_installation": "Installation verbinden",
     "api_token_description": "Melden Sie sich bei {url} an und verbinden Sie diese Installation durch Eingabe des API-Token. Ihre gekauften Module werden hier angezeigt, nachdem die Verbindung hergestellt wurde.",
@@ -1100,7 +1100,7 @@
     "consent": {
       "page_title": "App verbinden",
       "title": "{client} verbinden",
-      "subtitle": "{client} möchte Ihr InvoiceShelf-Konto verwenden.",
+      "subtitle": "{client} möchte Ihr HF Finance-Konto verwenden.",
       "redirect_notice": "Nach Ihrer Entscheidung werden Sie zu {host} zurückgeleitet. Fahren Sie nur fort, wenn Sie das dort gestartet haben.",
       "signed_in_as": "Angemeldet als {email}",
       "company": "Firma",
@@ -1117,9 +1117,9 @@
     },
     "connected_apps": {
       "title": "Verbundene Anwedungen",
-      "description": "KI-Assistenten, die Sie mit InvoiceShelf verbunden haben. Jeder davon ist in einem Ihrer Unternehmen tätig und verfügt über die Zugriffsrechte, die Sie ihm gewährt haben.",
+      "description": "KI-Assistenten, die Sie mit HF Finance verbunden haben. Jeder davon ist in einem Ihrer Unternehmen tätig und verfügt über die Zugriffsrechte, die Sie ihm gewährt haben.",
       "connect_title": "Einen Assistenten verbinden",
-      "connect_description": "Fügen Sie diesen Server einem Assistenten hinzu, der MCP unterstützt. Dadurch wird InvoiceShelf in Ihrem Browser geöffnet; dort melden Sie sich an, wählen das Unternehmen aus und legen fest, was der Assistent tun darf.",
+      "connect_description": "Fügen Sie diesen Server einem Assistenten hinzu, der MCP unterstützt. Dadurch wird HF Finance in Ihrem Browser geöffnet; dort melden Sie sich an, wählen das Unternehmen aus und legen fest, was der Assistent tun darf.",
       "server_url": "Serveradresse",
       "unavailable_title": "Nicht eingeschaltet",
       "unavailable_description": "Ein Administrator muss KI-Assistenten zuerst unter „Administration“ > „Einstellungen“ > „KI-Verbindungen“ erlauben.",
@@ -1151,12 +1151,12 @@
     "admin": {
       "menu_title": "KI-Verbindungen",
       "title": "KI-Verbindungen",
-      "description": "Lassen Sie KI-Assistenten wie Claude oder ChatGPT über das Model Context Protocol (MCP) mit InvoiceShelf zusammenarbeiten. Jeder Nutzer verbindet seinen eigenen Assistenten und legt fest, welches Unternehmen beteiligt ist und welche Aufgaben der Assistent übernehmen darf.",
+      "description": "Lassen Sie KI-Assistenten wie Claude oder ChatGPT über das Model Context Protocol (MCP) mit HF Finance zusammenarbeiten. Jeder Nutzer verbindet seinen eigenen Assistenten und legt fest, welches Unternehmen beteiligt ist und welche Aufgaben der Assistent übernehmen darf.",
       "enable": "Verbindung von KI-Assistenten zulassen",
       "enable_description": "Wenn die Funktion deaktiviert ist, werden der Server und seine Anmeldeseiten geschlossen, und verbundene Apps funktionieren nicht mehr. Durch erneutes Aktivieren werden sie wiederhergestellt.",
       "server_url": "Serveradresse",
       "insecure_title": "Diese Website wird nicht über HTTPS bereitgestellt",
-      "insecure_description": "Assistenten lehnen Server ohne HTTPS ab, und Anmeldetoken würden unverschlüsselt übertragen werden. Stellen Sie InvoiceShelf über HTTPS bereit, bevor Sie Assistenten zulassen.",
+      "insecure_description": "Assistenten lehnen Server ohne HTTPS ab, und Anmeldetoken würden unverschlüsselt übertragen werden. Stellen Sie HF Finance über HTTPS bereit, bevor Sie Assistenten zulassen.",
       "connections": "Noch keine verbundenen Apps | Eine verbundene App | {count} verbundene Apps",
       "keys_title": "Signaturschlüssel",
       "keys_description": "Die Schlüssel, mit denen der Zugriff jeder verbundenen App signiert wird.",
@@ -1443,7 +1443,7 @@
       "tax_id": "Steuernummer",
       "vat_id": "Umsatzsteuer-Identifikationsnummer",
       "company_logo": "Firmenlogo",
-      "section_description": "Informationen zu Ihrem Unternehmen, die auf Rechnungen, Angeboten und anderen von InvoiceShelf erstellten Dokumenten angezeigt werden.",
+      "section_description": "Informationen zu Ihrem Unternehmen, die auf Rechnungen, Angeboten und anderen von HF Finance erstellten Dokumenten angezeigt werden.",
       "phone": "Telefon",
       "country": "Land",
       "state": "Bundesland",
@@ -1799,7 +1799,7 @@
     "exchange_rate": {
       "exchange_rate": "Wechselkurs",
       "title": "Wechselkursprobleme korrigieren",
-      "description": "Bitte geben Sie den Wechselkurs aller unten genannten Währungen ein, um InvoiceShelf bei der korrekten Berechnung der Beträge in {currency} zu unterstützen.",
+      "description": "Bitte geben Sie den Wechselkurs aller unten genannten Währungen ein, um HF Finance bei der korrekten Berechnung der Beträge in {currency} zu unterstützen.",
       "drivers": "Treiber",
       "new_driver": "Neuen Anbieter hinzufügen",
       "edit_driver": "Anbieter bearbeiten",
@@ -1835,7 +1835,7 @@
       "title": "Steuersätze",
       "add_tax": "Steuersatz hinzufügen",
       "edit_tax": "Steuer bearbeiten",
-      "description": "Sie können Steuern nach Belieben hinzufügen oder entfernen. InvoiceShelf unterstützt Steuern auf einzelne Artikel sowie auf die Rechnung.",
+      "description": "Sie können Steuern nach Belieben hinzufügen oder entfernen. HF Finance unterstützt Steuern auf einzelne Artikel sowie auf die Rechnung.",
       "add_new_tax": "Neuen Steuersatz hinzufügen",
       "tax_settings": "Einstellungen Steuersatz",
       "tax_per_item": "Steuersatz pro Artikel",
@@ -1952,9 +1952,9 @@
     },
     "update_app": {
       "title": "Applikation aktualisieren",
-      "description": "Sie können InvoiceShelf ganz einfach aktualisieren, indem Sie auf die Schaltfläche unten klicken, um nach einem neuen Update zu suchen.",
+      "description": "Sie können HF Finance ganz einfach aktualisieren, indem Sie auf die Schaltfläche unten klicken, um nach einem neuen Update zu suchen.",
       "client_title": "Server-Update",
-      "client_description": "Prüfen Sie, ob der Server, mit dem diese App verbunden ist, eine neue InvoiceShelf-Version hat, und installieren Sie sie. Die App selbst wird über den App-Store Ihres Geräts aktualisiert.",
+      "client_description": "Prüfen Sie, ob der Server, mit dem diese App verbunden ist, eine neue HF Finance-Version hat, und installieren Sie sie. Die App selbst wird über den App-Store Ihres Geräts aktualisiert.",
       "client_versions": "Verbunden mit {server}, Server {serverVersion}, App {appVersion}",
       "check_update": "Nach Updates suchen",
       "insider_consent": "Opt-in für Insider-Releases. Nur für Testzwecke empfohlen.",
@@ -2008,7 +2008,7 @@
     },
     "disk": {
       "title": "Dateispeicher | Dateispeicher",
-      "description": "Standardmäßig verwendet InvoiceShelf Ihre lokale Festplatte zum Speichern von Sicherungen, Avatar und anderen Bilddateien. Sie können mehr als einen Speicherort wie DigitalOcean, S3 und Dropbox nach Ihren Wünschen konfigurieren.",
+      "description": "Standardmäßig verwendet HF Finance Ihre lokale Festplatte zum Speichern von Sicherungen, Avatar und anderen Bilddateien. Sie können mehr als einen Speicherort wie DigitalOcean, S3 und Dropbox nach Ihren Wünschen konfigurieren.",
       "created_at": "erstellt am",
       "dropbox": "Dropbox",
       "name": "Name",
@@ -2059,7 +2059,7 @@
       "disk_setting_description": "Aktivieren Sie dies, um eine Kopie jeder Rechnung, jedes Angebots und jedes Zahlungsbelegs als PDF automatisch auf Ihrem Standardspeicher abzulegen. Dadurch verringert sich die Ladezeit beim Anzeigen der PDFs.",
       "select_disk": "Speicherort auswählen",
       "disk_settings": "Speichermedienkonfiguration",
-      "confirm_delete": "Ihre existierenden Dateien und Ordner auf der angegebenen Festplatte werden nicht beeinflusst, aber Dieser Speicherort wird aus InvoiceShelf gelöscht",
+      "confirm_delete": "Ihre existierenden Dateien und Ordner auf der angegebenen Festplatte werden nicht beeinflusst, aber Dieser Speicherort wird aus HF Finance gelöscht",
       "action": "Aktion",
       "edit_file_disk": "Speicherort editieren",
       "success_create": "Speicher erfolgreich hinzugefügt",
@@ -2131,7 +2131,7 @@
     "skip": "Überspringen",
     "install_language": {
       "title": "Sprache auswählen",
-      "description": "Wähle eine Sprache aus in der InvoiceShelf installiert wird"
+      "description": "Wähle eine Sprache aus in der HF Finance installiert wird"
     },
     "database": {
       "database": "URL der Seite & Datenbank",
@@ -2156,7 +2156,7 @@
     },
     "verify_domain": {
       "title": "Domain-Verifizierung",
-      "desc": "InvoiceShelf verwendet Session-basierte Authentifizierung, die aus Sicherheitsgründen eine Domain-Verifizierung erfordert. Bitte geben Sie die Domain ein, auf der Sie auf Ihre Webanwendung zugreifen werden.",
+      "desc": "HF Finance verwendet Session-basierte Authentifizierung, die aus Sicherheitsgründen eine Domain-Verifizierung erfordert. Bitte geben Sie die Domain ein, auf der Sie auf Ihre Webanwendung zugreifen werden.",
       "app_domain": "Domain der App",
       "verify_now": "Jetzt verifizieren",
       "success": "Domain erfolgreich verifiziert.",
@@ -2215,7 +2215,7 @@
       "system_req": "System Anforderungen",
       "php_req_version": "Php (version {version} erforderlich)",
       "check_req": "Anforderungen prüfen",
-      "system_req_desc": "InvoiceShelf hat einige Serveranforderungen. Stellen Sie sicher, dass Ihr Server die erforderliche PHP-Version und alle unten genannten Erweiterungen hat."
+      "system_req_desc": "HF Finance hat einige Serveranforderungen. Stellen Sie sicher, dass Ihr Server die erforderliche PHP-Version und alle unten genannten Erweiterungen hat."
     },
     "errors": {
       "migrate_failed": "Migration ist Fehlgeschlagen",
@@ -2231,8 +2231,8 @@
   },
   "validation": {
     "invalid_phone": "Ungültige Telefonnummer",
-    "invalid_url": "Ungültige URL (Bsp.: http://www.invoiceshelf.com)",
-    "invalid_domain_url": "Ungültige URL (Bsp.: invoiceshelf.com)",
+    "invalid_url": "Ungültige URL (Bsp.: http://finance.hellofridaygroup.com)",
+    "invalid_domain_url": "Ungültige URL (Bsp.: hellofridaygroup.com)",
     "required": "Feld ist erforderlich",
     "email_incorrect": "Ungültige E-Mail.",
     "email_already_taken": "Die E-Mail ist bereits vergeben.",
@@ -2373,7 +2373,7 @@
     "invoice_reminder_not_due": "Erinnerungen werden nur für versendete, noch nicht bezahlte Rechnungen gesendet.",
     "invoice_reminder_no_email": "Dieser Kunde hat keine E-Mail-Adresse, an die eine Erinnerung gehen könnte.",
     "invoice_reminder_failed": "Die Erinnerung konnte nicht gesendet werden. Prüfen Sie die Mail-Einstellungen der Firma und versuchen Sie es erneut.",
-    "announcement_from_feed": "Ankündigungen des InvoiceShelf-Projekts können nur ausgeblendet werden."
+    "announcement_from_feed": "Ankündigungen des HF Finance-Projekts können nur ausgeblendet werden."
   },
   "pdf_estimate_label": "Angebot",
   "pdf_estimate_number": "Angebotsnummer",
@@ -2509,7 +2509,7 @@
     "info": "Hinweis"
   },
   "demo": {
-    "banner": "Das ist die InvoiceShelf-Demo. Alle teilen sie, und Änderungen werden bei jedem Zurücksetzen gelöscht.",
+    "banner": "Das ist die HF Finance-Demo. Alle teilen sie, und Änderungen werden bei jedem Zurücksetzen gelöscht.",
     "resets_in_hours": "Nächstes Zurücksetzen in {hours} Std. {minutes} Min.",
     "resets_in_minutes": "Nächstes Zurücksetzen in {minutes} Min.",
     "short": "Gemeinsame Demo",
@@ -2812,7 +2812,7 @@
     "empty_title": "Alles gelesen",
     "empty_description": "Hinweise zu Ihren Rechnungen, Angeboten und Zeitplänen erscheinen hier.",
     "empty_unread_description": "Es gibt nichts, das Sie noch nicht gelesen haben.",
-    "open": "In InvoiceShelf öffnen",
+    "open": "In HF Finance öffnen",
     "mail_footer": "Wählen Sie, welche Benachrichtigungen Sie per E-Mail bekommen",
     "deleted": "Benachrichtigung gelöscht",
     "just_now": "Gerade eben",
@@ -2946,7 +2946,7 @@
         "label": "Modul abgeschaltet",
         "description": "Ein Modul wird nach einem Upgrade abgeschaltet, weil es nicht zu dieser Version passt.",
         "title": "Modul {module} wurde abgeschaltet",
-        "body": "{module} passt nicht zu dieser Version von InvoiceShelf und wurde nach dem Upgrade abgeschaltet. {problems}"
+        "body": "{module} passt nicht zu dieser Version von HF Finance und wurde nach dem Upgrade abgeschaltet. {problems}"
       },
       "backup_failed": {
         "label": "Sicherung fehlgeschlagen",
@@ -3002,15 +3002,15 @@
   },
   "announcements": {
     "title": "Ankündigungen",
-    "description": "Teilen Sie allen auf dieser Installation auf einmal etwas mit. Warnungen und kritische Ankündigungen erscheinen zusätzlich als Banner oben in der App. Ankündigungen des InvoiceShelf-Projekts erscheinen ebenfalls hier; Sie können sie ausblenden.",
+    "description": "Teilen Sie allen auf dieser Installation auf einmal etwas mit. Warnungen und kritische Ankündigungen erscheinen zusätzlich als Banner oben in der App. Ankündigungen des HF Finance-Projekts erscheinen ebenfalls hier; Sie können sie ausblenden.",
     "add": "Ankündigung hinzufügen",
     "edit": "Ankündigung bearbeiten",
     "saved": "Ankündigung gespeichert",
     "deleted": "Ankündigung gelöscht",
     "confirm_delete": "Die Ankündigung verschwindet für alle.",
     "empty_title": "Keine Ankündigungen",
-    "empty_description": "Ankündigungen, die Sie hinzufügen, und solche des InvoiceShelf-Projekts erscheinen hier.",
-    "from_feed": "Von InvoiceShelf",
+    "empty_description": "Ankündigungen, die Sie hinzufügen, und solche des HF Finance-Projekts erscheinen hier.",
+    "from_feed": "Von HF Finance",
     "shown": "Angezeigt",
     "open": "Öffnen",
     "dismiss": "Ausblenden",

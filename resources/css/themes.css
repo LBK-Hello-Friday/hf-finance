@@ -5,48 +5,48 @@
  * Values are free to change.
  */
 :root {
-    /* Accent: refined indigo, the InvoiceShelf violet-blue */
-    --color-primary-50: #f3f3fe;
-    --color-primary-100: #e7e6fd;
-    --color-primary-200: #d1cefb;
-    --color-primary-300: #afa8f7;
-    --color-primary-400: #877cf1;
-    --color-primary-500: #5f50e8;
-    --color-primary-600: #4c3cd6;
-    --color-primary-700: #3e30b3;
-    --color-primary-800: #342a90;
-    --color-primary-900: #2c2573;
-    --color-primary-950: #1b1647;
+    /* Accent: Hello Friday burgundy (#6D001E = primary-600, the button fill) */
+    --color-primary-50: #fbf3f5;
+    --color-primary-100: #f6e4e8;
+    --color-primary-200: #eec9d1;
+    --color-primary-300: #e0a0ae;
+    --color-primary-400: #c96a80;
+    --color-primary-500: #a8304f;
+    --color-primary-600: #6d001e;
+    --color-primary-700: #5a0019;
+    --color-primary-800: #470014;
+    --color-primary-900: #36000f;
+    --color-primary-950: #22000a;
 
     /* Text and icons drawn on a primary fill */
     --color-on-primary: #ffffff;
 
     /* Surfaces: surface (cards) > secondary (insets) > tertiary (canvas) */
     --color-surface: #ffffff;
-    --color-surface-secondary: #f8f8fc;
-    --color-surface-tertiary: #f2f2f8;
-    --color-surface-muted: #e8e8f0;
+    --color-surface-secondary: #fafafa;
+    --color-surface-tertiary: #fafafa;
+    --color-surface-muted: #f4f4f5;
 
     /* Text */
-    --color-heading: #161827;
-    --color-body: #3c4052;
-    --color-muted: #646a7e;
-    --color-subtle: #6a6e7d;
+    --color-heading: #09090b;
+    --color-body: #3f3f46;
+    --color-muted: #71717a;
+    --color-subtle: #71717a;
 
     /* Borders */
-    --color-line-light: #e6e8ee;
-    --color-line-default: #d8dbe3;
-    --color-line-strong: #bfc3cf;
+    --color-line-light: #f4f4f5;
+    --color-line-default: #e4e4e7;
+    --color-line-strong: #d4d4d8;
     /*
      * Checkbox and switch outlines: 3:1 against the darkest surface they sit
      * on, a modal's glass over the dimmed page (WCAG 1.4.11). Text fields use
      * line-strong instead (see the form base styles in invoiceshelf.css).
      */
-    --color-control-border: #828590;
+    --color-control-border: #71717a;
 
     /* Hover */
-    --color-hover: #f5f6f9;
-    --color-hover-strong: #eceef3;
+    --color-hover: #f4f4f5;
+    --color-hover-strong: #e4e4e7;
 
     /* Kept for modules; the host header no longer paints a gradient */
     --color-header-from: var(--color-primary-600);
@@ -57,34 +57,34 @@
      * accent, so the navigation carries the identity and the content stays
      * light and readable.
      */
-    --color-chrome: #1c1845;
-    --color-chrome-raised: #262157;
-    --color-chrome-fg: #f4f3ff;
-    --color-chrome-muted: #aaa6d6;
+    --color-chrome: #09090b;
+    --color-chrome-raised: #18181b;
+    --color-chrome-fg: #fafafa;
+    --color-chrome-muted: #a1a1aa;
     --color-chrome-line: rgb(255 255 255 / 0.1);
     --color-chrome-hover: rgb(255 255 255 / 0.07);
     --color-chrome-active: rgb(255 255 255 / 0.13);
-    --color-chrome-accent: #a79dff;
+    --color-chrome-accent: #e0a0ae;
 
     /* The brand gradient behind the dashboard's lead figure */
-    --color-hero-from: #2a2175;
-    --color-hero-to: #5b4be6;
+    --color-hero-from: #36000f;
+    --color-hero-to: #6d001e;
 
     /*
      * Glass. Translucent surfaces over the ambient canvas: the fill, a light
      * top edge that catches the light, and the outer hairline that keeps the
      * shape crisp on a pale ground.
      */
-    --glass-fill: rgb(255 255 255 / 0.7);
-    --glass-fill-strong: rgb(255 255 255 / 0.8);
-    --glass-highlight: rgb(255 255 255 / 0.9);
-    --glass-edge: rgb(28 24 69 / 0.08);
-    --glass-bar: rgb(242 242 248 / 0.72);
+    --glass-fill: #ffffff;
+    --glass-fill-strong: #ffffff;
+    --glass-highlight: transparent;
+    --glass-edge: #e4e4e7;
+    --glass-bar: rgb(255 255 255 / 0.9);
 
     /* Ambient light on the canvas, which the glass picks up */
-    --ambient-1: color-mix(in srgb, var(--color-primary-500) 16%, transparent);
-    --ambient-2: color-mix(in srgb, var(--color-chart-2) 10%, transparent);
-    --ambient-3: color-mix(in srgb, var(--color-primary-300) 12%, transparent);
+    --ambient-1: transparent;
+    --ambient-2: transparent;
+    --ambient-3: transparent;
 
     /* Buttons */
     --color-btn-primary: var(--color-primary-600);
@@ -142,64 +142,64 @@
 }
 
 [data-theme="dark"] {
-    --color-primary-50: rgb(135 124 241 / 0.12);
-    --color-primary-100: rgb(135 124 241 / 0.2);
-    --color-primary-200: rgb(135 124 241 / 0.32);
-    --color-primary-300: #6e62d9;
-    --color-primary-400: #9d94f5;
-    --color-primary-500: #a9a1f7;
-    --color-primary-600: #b8b1f9;
-    --color-primary-700: #cbc6fb;
-    --color-primary-800: #dad6fc;
-    --color-primary-900: #e7e4fd;
-    --color-primary-950: #f3f2fe;
+    --color-primary-50: rgb(224 160 174 / 0.12);
+    --color-primary-100: rgb(224 160 174 / 0.2);
+    --color-primary-200: rgb(224 160 174 / 0.32);
+    --color-primary-300: #b84a66;
+    --color-primary-400: #e0879c;
+    --color-primary-500: #eb9db0;
+    --color-primary-600: #f1b3c2;
+    --color-primary-700: #f5c8d2;
+    --color-primary-800: #f9dbe2;
+    --color-primary-900: #fbe8ec;
+    --color-primary-950: #fdf3f5;
     --color-on-primary: #ffffff;
 
-    --color-surface: #18181f;
-    --color-surface-secondary: #14141b;
-    --color-surface-tertiary: #0e0e13;
-    --color-surface-muted: #2a2a35;
+    --color-surface: #09090b;
+    --color-surface-secondary: #0c0c0e;
+    --color-surface-tertiary: #09090b;
+    --color-surface-muted: #27272a;
 
-    --color-heading: #eef0f5;
-    --color-body: #c7cbd6;
-    --color-muted: #959bab;
-    --color-subtle: #7b8191;
+    --color-heading: #fafafa;
+    --color-body: #d4d4d8;
+    --color-muted: #a1a1aa;
+    --color-subtle: #8b8b94;
 
-    --color-line-light: #262a33;
-    --color-line-default: #333844;
-    --color-line-strong: #4a5060;
-    --color-control-border: #666a75;
+    --color-line-light: #1f1f23;
+    --color-line-default: #27272a;
+    --color-line-strong: #3f3f46;
+    --color-control-border: #71717a;
 
-    --color-hover: #1f222a;
-    --color-hover-strong: #282c36;
+    --color-hover: #18181b;
+    --color-hover-strong: #27272a;
 
-    --color-header-from: #4c3cd6;
-    --color-header-to: #5f50e8;
+    --color-header-from: #6d001e;
+    --color-header-to: #8f0f30;
 
-    --color-chrome: #13111f;
-    --color-chrome-raised: #1c1930;
-    --color-chrome-fg: #eeedf7;
-    --color-chrome-muted: #928eb8;
+    --color-chrome: #09090b;
+    --color-chrome-raised: #18181b;
+    --color-chrome-fg: #fafafa;
+    --color-chrome-muted: #a1a1aa;
     --color-chrome-line: rgb(255 255 255 / 0.07);
     --color-chrome-hover: rgb(255 255 255 / 0.05);
     --color-chrome-active: rgb(255 255 255 / 0.09);
-    --color-chrome-accent: #a79dff;
+    --color-chrome-accent: #eb9db0;
 
-    --color-hero-from: #231c5c;
-    --color-hero-to: #4637c4;
+    --color-hero-from: #36000f;
+    --color-hero-to: #8f0f30;
 
-    --glass-fill: rgb(26 26 34 / 0.62);
-    --glass-fill-strong: rgb(30 30 40 / 0.8);
-    --glass-highlight: rgb(255 255 255 / 0.07);
-    --glass-edge: rgb(255 255 255 / 0.06);
-    --glass-bar: rgb(14 14 19 / 0.7);
+    --glass-fill: #09090b;
+    --glass-fill-strong: #09090b;
+    --glass-highlight: transparent;
+    --glass-edge: #27272a;
+    --glass-bar: rgb(9 9 11 / 0.9);
 
-    --ambient-1: rgb(95 80 232 / 0.22);
-    --ambient-2: rgb(27 175 122 / 0.08);
-    --ambient-3: rgb(135 124 241 / 0.1);
+    --ambient-1: transparent;
+    --ambient-2: transparent;
+    --ambient-3: transparent;
 
-    --color-btn-primary: #5a4be3;
-    --color-btn-primary-hover: #6a5cec;
+    --color-btn-primary: #8f0f30;
+    --color-btn-primary-hover: #a3183c;
 
     --color-status-green: #5fd494;
     --color-status-green-bg: rgb(52 199 120 / 0.14);

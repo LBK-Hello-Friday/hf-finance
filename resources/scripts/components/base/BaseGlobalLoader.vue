@@ -2,7 +2,7 @@
   <div class="flex flex-col items-center justify-center h-screen">
     <MainLogo
       class="w-auto h-10 mb-6 text-heading"
-      alt="InvoiceShelf Logo"
+      alt="HF Finance"
     />
     <div class="flex space-x-1.5">
       <span class="loader-dot" />

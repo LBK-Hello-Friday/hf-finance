@@ -1,0 +1,80 @@
+# HF Finance on Render. Database: Supabase Postgres (session pooler).
+# storage/ sits on a persistent disk: it holds APP_KEY, uploaded logos, PDF
+# templates and OAuth keys, all of which must survive redeploys.
+services:
+  - type: web
+    name: hf-finance
+    runtime: docker
+    dockerfilePath: ./docker/production/Dockerfile
+    dockerContext: .
+    plan: starter
+    region: oregon
+    branch: hf-finance
+    healthCheckPath: /healthcheck
+    domains:
+      - finance.hellofridaygroup.com
+    disk:
+      name: hf-finance-storage
+      mountPath: /var/www/html/storage
+      sizeGB: 5
+    envVars:
+      - key: PORT
+        value: "8080"
+      - key: APP_NAME
+        value: HF Finance
+      - key: APP_ENV
+        value: production
+      - key: APP_DEBUG
+        value: "false"
+      - key: APP_URL
+        value: https://finance.hellofridaygroup.com
+      - key: APP_TIMEZONE
+        value: America/Los_Angeles
+      - key: SESSION_DOMAIN
+        value: finance.hellofridaygroup.com
+      - key: SANCTUM_STATEFUL_DOMAINS
+        value: finance.hellofridaygroup.com
+      - key: TRUSTED_PROXIES
+        value: "*"
+      # White-label: no "Powered by" line, no upstream announcements; the AGPL source link points at our fork
+      - key: INVOICESHELF_POWERED_BY
+        value: "false"
+      - key: INVOICESHELF_ANNOUNCEMENTS_FEED
+        value: "false"
+      - key: INVOICESHELF_SOURCE_URL
+        value: https://github.com/LBK-Hello-Friday/hf-finance
+      # Keeps PHP-FPM inside the starter instance's 512 MB
+      - key: PHP_FPM_PM_MAX_CHILDREN
+        value: "8"
+      # Supabase > Connect > Session pooler (IPv4). Not the direct host: it is IPv6-only.
+      - key: DB_CONNECTION
+        value: pgsql
+      - key: DB_HOST
+        sync: false # aws-0-<region>.pooler.supabase.com
+      - key: DB_PORT
+        value: "5432"
+      - key: DB_DATABASE
+        value: postgres
+      - key: DB_USERNAME
+        sync: false # postgres.<project-ref>
+      - key: DB_PASSWORD
+        sync: false
+      - key: DB_SSLMODE
+        value: require
+      # Resend over SMTP
+      - key: MAIL_MAILER
+        value: smtp
+      - key: MAIL_HOST
+        value: smtp.resend.com
+      - key: MAIL_PORT
+        value: "465"
+      - key: MAIL_SCHEME
+        value: smtps
+      - key: MAIL_USERNAME
+        value: resend
+      - key: MAIL_PASSWORD
+        sync: false # Resend API key
+      - key: MAIL_FROM_ADDRESS
+        value: finance@hellofridaygroup.com
+      - key: MAIL_FROM_NAME
+        value: HF Finance

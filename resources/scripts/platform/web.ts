@@ -47,7 +47,7 @@ function describeBrowser(): string {
     return `${browser} on ${system}`
   }
 
-  return browser ?? system ?? 'InvoiceShelf client'
+  return browser ?? system ?? 'HF Finance client'
 }
 
 /**

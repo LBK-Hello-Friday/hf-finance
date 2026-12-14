@@ -123,7 +123,7 @@ return [
     */
 
     'from' => [
-        'address' => env('MAIL_FROM_ADDRESS', 'hello@invoiceshelf.com'),
+        'address' => env('MAIL_FROM_ADDRESS', 'finance@hellofridaygroup.com'),
         'name' => env('MAIL_FROM_NAME', 'InvoiceShelf'),
     ],
 
