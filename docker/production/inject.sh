@@ -1,7 +1,10 @@
 #!/bin/bash
 function replace_or_insert() {
+    local value="$2"
+    # dotenv rejects an unquoted value with whitespace (APP_NAME="HF Finance")
+    case "$value" in *[[:space:]]*) value="\"${value}\"" ;; esac
     # Voodoo magic: https://superuser.com/a/976712
-    grep -q "^${1}=" /var/www/html/.env && sed "s|^${1}=.*|${1}=${2}|" -i /var/www/html/.env || sed "$ a\\${1}=${2}" -i /var/www/html/.env
+    grep -q "^${1}=" /var/www/html/.env && sed "s|^${1}=.*|${1}=${value}|" -i /var/www/html/.env || sed "$ a\\${1}=${value}" -i /var/www/html/.env
 }
 
 replace_or_insert "CONTAINERIZED" "true"
