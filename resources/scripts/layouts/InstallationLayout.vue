@@ -17,7 +17,7 @@
         <img
           v-else
           :src="loginPageLogo"
-          alt="InvoiceShelf"
+          alt="HF Finance"
           class="h-12 w-auto"
         />
       </div>

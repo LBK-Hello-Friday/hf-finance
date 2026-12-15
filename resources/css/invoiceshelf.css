@@ -1,5 +1,5 @@
 @import "tailwindcss";
-@import "@fontsource-variable/geologica";
+@import "@fontsource-variable/geist";
 @import "./themes.css";
 @import "./components/animation.css";
 @import "./components/v-tooltips.css";
@@ -172,8 +172,8 @@
   @keyframes rise-out {
     to { opacity: 0; transform: translateY(0.25rem); }
   }
-  --font-base: "Geologica Variable", "Noto Sans Arabic Variable", "Noto Sans Hebrew Variable", ui-sans-serif, system-ui, sans-serif;
-  --font-sans: "Geologica Variable", "Noto Sans Arabic Variable", "Noto Sans Hebrew Variable", ui-sans-serif, system-ui, sans-serif;
+  --font-base: "Geist Variable", "Noto Sans Arabic Variable", "Noto Sans Hebrew Variable", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "Geist Variable", "Noto Sans Arabic Variable", "Noto Sans Hebrew Variable", ui-sans-serif, system-ui, sans-serif;
 
   /*
    * Type roles on top of Tailwind's own scale (which modules inherit and is
