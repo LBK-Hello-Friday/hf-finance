@@ -63,7 +63,8 @@ FROM base AS production
     # a fresh volume from the image path, ownership included: with no directory in
     # the image the mount point is created root-owned and every marketplace install
     # dies with "mkdir(): Permission denied". Create it here, as www-data.
-    RUN mkdir -p /var/www/html/Modules
+    # The installer also wants bootstrap/cache at 775; a git checkout gives 755.
+    RUN mkdir -p /var/www/html/Modules && chmod 775 /var/www/html/bootstrap/cache
     # The public disk's link, made here so a read-only root has it too. The
     # entrypoint still repairs it on a writable one.
     RUN ln -sfn /var/www/html/storage/app/public /var/www/html/public/storage
